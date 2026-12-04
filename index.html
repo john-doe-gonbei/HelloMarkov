@@ -115,7 +115,7 @@
   });
 
   // ---- タイプライター表示（スクランブル演出） ----
-  var FRAME_MS = 55;    // 1コマの長さ（大きいほどゆっくり）
+  var FRAME_MS = 15;    // 1コマの長さ（大きいほどゆっくり）
   var PRELUDE_MS = 600; // 表示が始まってから最初の一文字が動き出すまでの余韻
   var SCRAMBLE = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
 
@@ -889,8 +889,8 @@
   var nextText = next.querySelector('h1');
   function route() {
     var PAGES = {   // 2ページ目以降は同じ構成で、本文だけ違う（<br> が改行）
-      '#test':  "Hello.<br>I think we’d get along well.<br>Actually, I’m looking for something—something *really, really, really long*. It should last about 20 seconds.<br>This isn’t a riddle, by the way.<br>Let me know if you figure it out.",
-      '#test2': "That’s it! Thanks!<br>Don’t you think this is a great video? Nothing beats pizza at a time like this.<br>My friends Vinton and Bob both recommended the same pizza place, but it turns out Vinton only remembered the name of the town, while Bob only remembered the name of the street.<br><br>On their own, neither of them could figure out which place it was.<br><br>But once Vinton heard what Bob can't identify it, he was able to identify the shop.<br><br>And when Bob heard it, he was able to too.<br><br>Where do you think it is?<br><br>I’ve managed to narrow down the possibilities:<br><br>Europe Town: Summer Street, Winter Street<br>Asia Town: Summer Street, Autumn Street, Rainy Season Street<br>Arab Town: Spring Street, Rainy Season Street<br>Africa Town: Spring Street, Autumn Street, Dry Season Street",
+      '#test': "Hello.<br>I think we’d get along well.<br>Nothing brings you closer than watching a fun movie together, right? I mean, it's not really fancy enough to call a movie, though.<br>Actually, I’m looking for something—something *really, really, really long*. It should last about 20 seconds.<br>This isn’t a riddle, by the way.<br>Let me know if you figure it out.",
+      '#test2': "That’s it! Thanks!<br>Don’t you think this is a great video? Nothing beats pizza at a time like this.<br>Speaking of pizza, Vinton and Bob introduced me to a shop.<br>Winton knew the name of the town, and Bob apparently remembered only the name of the street.<br>With just that, they couldn't tell which shop it was.<br>But Winton let it slip that he was sure Bob couldn't tell which shop it was.<br>Hearing that, Bob figured out the shop.<br>Then, seeing that Bob had figured it out, Winton figured it out too.<br>When I told them, \"Quit teasing me and just tell me,\" they said, \"Work it out yourself.\"<br>Based on where they usually hang out, it's one of these:<br>European Town: Summer Street, Winter Street<br>Asian Town: Summer Street, Autumn Street, Rainy Season Street<br>Arab Town: Rainy Season Street, Spring Street<br>African Town: Spring Street, Autumn Street, Dry Season Street<br>Can you figure it out?"
       '#test3': "Ah, here it is—Comet Ping Pong.<br>For some reason, it’s apparently quite a famous spot. I hear they even hand out free pizza during erections.<br>Sorry, but I can’t leave this place—could you go and get some for me instead? You can find it right here... <a href=\"https://john-doe-gonbei.github.io/Cometpingpong/\">https://john-doe-gonbei.github.io/Cometpingpong/</a><br>You can get there from this link.<br><br>I’m not sure if I’ve mentioned this before—or maybe I haven’t—but you’re supposed to eat an \"apple,\" aren’t you?<br>As for the pizza, any kind will do; I think we can work something out.<br>Just don’t forget the \"apple.\"<br>And remember: a little joke is something everyone needs in life."
     };
     var isNext = PAGES.hasOwnProperty(location.hash);
